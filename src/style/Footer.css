@@ -1,0 +1,66 @@
+.footer{
+
+    background:#111;
+    color:white;
+    padding:70px 0 20px;
+}
+
+.logo{
+
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.logo span{
+
+    color:#ff6600;
+}
+
+.footer p{
+
+    color:#bdbdbd;
+    line-height:1.8;
+}
+
+.footer h5{
+
+    margin-bottom:20px;
+    color:white;
+}
+
+.footer ul{
+
+    list-style:none;
+    padding:0;
+}
+
+.footer ul li{
+
+    margin-bottom:12px;
+    color:#bdbdbd;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.footer ul li:hover{
+
+    color:#ff6600;
+    padding-left:6px;
+}
+
+.footer hr{
+
+    border-color:#333;
+    margin:40px 0 20px;
+}
+
+.bottom-footer{
+
+    text-align:center;
+}
+
+.bottom-footer p{
+
+    margin:0;
+    color:#999;
+}

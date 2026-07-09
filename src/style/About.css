@@ -1,0 +1,44 @@
+.about{
+
+    background:#f8f8f8;
+}
+
+.about-hero{
+
+    background:linear-gradient(to right,#111,#444);
+    color:white;
+    padding:120px 20px;
+}
+
+.about-hero h1{
+
+    font-size:4rem;
+    font-weight:bold;
+}
+
+.about-hero p{
+
+    max-width:600px;
+    margin:auto;
+    color:#ddd;
+}
+
+.choose-card{
+
+    background:white;
+    padding:40px 20px;
+    text-align:center;
+    border-radius:20px;
+    transition:.4s;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.choose-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.choose-card h4{
+
+    margin:20px 0;
+}

@@ -1,0 +1,192 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+section{
+    padding:70px 0;
+    background:#f8f9fa;
+}
+
+.tranding{
+    background:linear-gradient(135deg,#111,#2c2c2c);
+    color:white;
+    border-radius:25px;
+    padding:50px 40px;
+    overflow:hidden;
+    position:relative;
+    min-height:420px;
+}
+
+/* Left */
+
+.left-content{
+    flex:1;
+}
+
+.sale-tag{
+    color:#ff4d4d;
+    font-size:24px;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.sale-percent{
+    font-size:110px;
+    font-weight:800;
+    line-height:1;
+}
+
+/* Center Image */
+
+.fasion{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.fasion img{
+    width:100%;
+    max-width:320px;
+    transition:.5s;
+}
+
+.fasion img:hover{
+    transform:scale(1.08) rotate(-5deg);
+}
+
+/* Right */
+
+.right-content{
+    flex:1;
+}
+
+.org{
+    color:#ff4d4d;
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.fch{
+    font-size:45px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.right-content p{
+    color:#ddd;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.right-content .btn{
+    background:#ff4d4d;
+    color:white;
+    padding:12px 35px;
+    border:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.right-content .btn:hover{
+    background:white;
+    color:black;
+    transform:translateY(-3px);
+}
+
+.right-content h1:last-child{
+    font-size:45px;
+    margin-top:25px;
+    color:#fff;
+}
+
+/* Tablet */
+
+@media (max-width:992px){
+
+.tranding{
+    flex-direction:column;
+    text-align:center;
+    gap:30px;
+}
+
+.right-content{
+    text-align:center !important;
+}
+
+.sale-percent{
+    font-size:90px;
+}
+
+.fch{
+    font-size:36px;
+}
+
+.fasion img{
+    max-width:270px;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+.tranding{
+    padding:35px 20px;
+}
+
+.sale-percent{
+    font-size:70px;
+}
+
+.sale-tag{
+    font-size:20px;
+}
+
+.fch{
+    font-size:30px;
+}
+
+.org{
+    font-size:18px;
+}
+
+.right-content p{
+    font-size:15px;
+}
+
+.fasion img{
+    max-width:220px;
+}
+
+.right-content h1:last-child{
+    font-size:35px;
+}
+
+}
+
+/* Small Mobile */
+
+@media (max-width:576px){
+
+.sale-percent{
+    font-size:60px;
+}
+
+.fch{
+    font-size:26px;
+}
+
+.right-content .btn{
+    width:100%;
+}
+
+.fasion img{
+    max-width:180px;
+}
+
+}
